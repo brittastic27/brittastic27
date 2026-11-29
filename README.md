@@ -1,10 +1,8 @@
-# Hi, I’m Brittney 👋🏾
+# Hii, I’m Brittney 👋🏾
 
 🎓 Computer Science junior at Princeton University w/ minors in Cognitive Science and Computing, Society, & Policy
 
 🎨 Interested in HCI, UI/UX design, product design, frontend & full-stack dev, web & mobile dev, and video games  
-
-🧩 I enjoy building interactive, user-centered software and learning by doing. I build with React and Next.js, and I'm Product Management Lead for TigerLift, a campus ridesharing platform with TigerApps
 
 🎯 Fun fact: I spent summer '25 in Tokyo, Japan working at an IT consulting and web services company (I also explored, ate a lot of 7/11, and learned a bit of basic Japanese)
 
